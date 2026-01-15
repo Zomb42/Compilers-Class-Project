@@ -1,0 +1,11 @@
+max: function integer (a: integer, b: integer) = {
+    if (a > b) {
+        return a;
+    } else {
+        return b;
+    }
+}
+
+main: function integer () = {
+    return max(15, 10);
+}

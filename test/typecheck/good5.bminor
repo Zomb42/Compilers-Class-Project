@@ -1,0 +1,8 @@
+main: function integer () = {
+    arr: array [5] integer;  // Local array, no initializer - OK!
+    arr[0] = 1;
+    arr[2] = 3;
+    x: integer = arr[2];
+    arr[3] = 10;
+    return 0;
+}

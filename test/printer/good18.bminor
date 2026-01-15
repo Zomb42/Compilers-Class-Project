@@ -1,0 +1,6 @@
+test_doubles: function void () = {
+	a: double = 3.14159;
+	b: double = 2.5e10;
+	c: double = 1.23e-5;
+	d: double = 6.02E23;
+}

@@ -1,0 +1,4 @@
+main: function integer () = {
+    if(true) x: integer = 10;
+    return 0;
+}

@@ -1,0 +1,8 @@
+test_escapes: function void () = {
+	newline: string = "Hello\nWorld";
+	tab: string = "Tab\there";
+	quote: string = "She said \"hi\"";
+	backslash: string = "Path\\to\\file";
+	bell: char = '\a';
+	escape: char = '\e';
+}

@@ -1,0 +1,7 @@
+// Using non-integer as array index 
+main: function integer () = {
+    arr: array [5] integer;
+    s: string = "2";
+    x: integer = arr[s];
+    return 0;
+}

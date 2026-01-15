@@ -1,0 +1,8 @@
+a: integer = 1;
+b: integer = 2;
+c: integer = 3;
+
+main: function integer () = {
+    print a, b, c;
+    return 0;
+}

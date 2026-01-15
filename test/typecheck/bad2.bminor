@@ -1,0 +1,7 @@
+// Comparing incompatible types 
+main: function integer () = {
+    x: integer = 5;
+    s: string = "hello";
+    b: boolean = x < s;
+    return 0;
+}

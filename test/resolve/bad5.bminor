@@ -1,0 +1,4 @@
+main: function integer () = {
+    foo(10);
+    return 0;
+}

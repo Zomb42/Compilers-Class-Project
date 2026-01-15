@@ -1,0 +1,5 @@
+arr: array [4] integer = {10, 20, 30, 40};
+
+main: function integer () = {
+    return arr[0] + arr[1] + arr[2] + arr[3];
+}

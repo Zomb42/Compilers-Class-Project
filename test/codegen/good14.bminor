@@ -1,0 +1,10 @@
+main: function integer () = {
+    a: boolean = true;
+    b: boolean = false;
+    c: boolean = true;
+    
+    if ((a && b) || c) {
+        return 1;
+    }
+    return 0;
+}

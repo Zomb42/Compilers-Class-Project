@@ -1,0 +1,6 @@
+main: function integer () = {
+    {
+        print nonexistent;
+    }
+    return 0;
+}

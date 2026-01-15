@@ -1,0 +1,7 @@
+// Using && on integers 
+main: function integer () = {
+    x: integer = 5;
+    y: integer = 10;
+    z: boolean = x && y;
+    return 0;
+}

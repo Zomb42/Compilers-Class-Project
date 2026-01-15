@@ -1,0 +1,8 @@
+//Using integer in if condition 
+main: function integer () = {
+    x: integer = 5;
+    if(x) {
+        print "test\n";
+    }
+    return 0;
+}

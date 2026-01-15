@@ -1,0 +1,7 @@
+f: function void (x: integer, x: integer) = {
+    print x;
+}
+
+main: function integer () = {
+    return 0;
+}

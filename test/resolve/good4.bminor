@@ -1,0 +1,14 @@
+x: integer = 100;
+
+foo: function integer (a: integer) = {
+    return a + x;
+}
+
+bar: function integer (b: integer) = {
+    x: integer = 50;
+    return b + x;
+}
+
+main: function integer () = {
+    return foo(10) + bar(20);
+}

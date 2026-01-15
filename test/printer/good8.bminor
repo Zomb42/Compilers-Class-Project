@@ -1,0 +1,15 @@
+process_array: function integer (arr: array [] integer) = {
+	i: integer;
+	sum: integer = 0;
+	for(i=0;i<#arr;i++) {
+		sum = sum+arr[i];
+	}
+	return sum;
+}
+
+main: function integer () = {
+	data: array [5] integer = {10,20,30,40,50};
+	total: integer = process_array(data);
+	print "Sum: ", total, "\n";
+	return 0;
+}

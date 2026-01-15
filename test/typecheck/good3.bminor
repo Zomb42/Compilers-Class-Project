@@ -1,0 +1,12 @@
+// If statements with boolean conditions 
+main: function integer () = {
+    y: auto = 58.3;
+    4.3 > 3.2;
+    x: integer = 10;
+    if(x > 5) {
+        print "big\n";
+    } else {
+        print "small\n";
+    }
+    return 0;
+}

@@ -1,0 +1,19 @@
+z: boolean = a!=b;
+test_ops: function integer () = {
+	a: integer = 2+3*4;
+	b: integer = (2+3)*4;
+	c: integer = 2^3^2;
+	d: integer = -5+3;
+	e: integer = 10%3;
+	f: integer = 20/4;
+	g: boolean = a<b;
+	h: boolean = a<=b;
+	i: boolean = a>b;
+	j: boolean = a>=b;
+	k: boolean = a==b;
+	m: boolean = a!=b;
+	n: boolean = g&&h;
+	o: boolean = g||h;
+	p: boolean = !g;
+	return a;
+}

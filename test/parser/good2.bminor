@@ -1,0 +1,4 @@
+x: integer = 5;
+y: string = "hello";
+z: boolean = true;
+

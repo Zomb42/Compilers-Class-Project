@@ -1,0 +1,9 @@
+// Boolean expressions 
+main: function integer () = {
+    a: boolean = true;
+    b: boolean = false;
+    c: boolean = a && b;
+    d: boolean = a || b;
+    e: boolean = !a;
+    return 0;
+}

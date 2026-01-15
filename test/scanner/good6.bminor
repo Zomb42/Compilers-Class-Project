@@ -1,0 +1,3 @@
+c1: char = 'A';
+c2: char = '\n';
+c3: char = '\'';

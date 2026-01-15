@@ -1,0 +1,6 @@
+// simple integer arithmetic 
+main: function integer () = {
+    x: integer = 5 + 10;
+    y: integer = x * 2;
+    return y;
+}

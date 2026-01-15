@@ -1,0 +1,11 @@
+doubleIT: function integer (x: integer) = {
+    return x * 2;
+}
+
+triple: function integer (x: integer) = {
+    return x * 3;
+}
+
+main: function integer () = {
+    return doubleIT(5) + triple(3);
+}

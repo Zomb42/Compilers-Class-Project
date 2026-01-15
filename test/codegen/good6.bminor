@@ -1,0 +1,9 @@
+main: function integer () = {
+    x: boolean = true;
+    y: boolean = false;
+    if (x && !y) {
+        return 20;
+    } else {
+        return 0;
+    }
+}

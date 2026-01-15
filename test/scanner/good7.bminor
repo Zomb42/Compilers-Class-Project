@@ -1,0 +1,2 @@
+/* C-style comment */
+x: integer = 5; // C++ style comment

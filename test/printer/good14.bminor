@@ -1,0 +1,12 @@
+helper1: function integer (n: integer) = {
+	return n*2;
+}
+
+helper2: function integer (n: integer) = {
+	return helper1(n)+1;
+}
+
+main: function integer () = {
+	result: integer = helper2(21);
+	return result;
+}

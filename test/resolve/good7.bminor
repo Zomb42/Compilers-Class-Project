@@ -1,0 +1,9 @@
+compute: function integer (a: integer, b: integer, c: integer) = {
+    result: integer = a + b + c;
+    temp: integer = result * 2;
+    return temp;
+}
+
+main: function integer () = {
+    return compute(1, 2, 3);
+}

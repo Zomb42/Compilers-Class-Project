@@ -1,0 +1,9 @@
+//Function calls with correct types 
+add: function integer (a: integer, b: integer) = {
+    return a + b;
+}
+
+main: function integer () = {
+    result: integer = add(5, 10);
+    return result;
+}

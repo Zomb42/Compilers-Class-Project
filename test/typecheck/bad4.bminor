@@ -1,0 +1,6 @@
+//Assigning wrong type to variable 
+main: function integer () = {
+    x: integer;
+    x = "hello";
+    return 0;
+}

@@ -1,0 +1,9 @@
+// Wrong function argument type 
+foo: function void (x: integer) = {
+    print x;
+}
+
+main: function integer () = {
+    foo("hello");
+    return 0;
+}

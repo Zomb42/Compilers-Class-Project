@@ -1,0 +1,11 @@
+main: function integer () = {
+    x: integer = 1;
+    {
+        y: integer = 2;
+        {
+            z: integer = 3;
+            print x, y, z;
+        }
+    }
+    return 0;
+}

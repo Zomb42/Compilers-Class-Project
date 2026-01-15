@@ -1,0 +1,9 @@
+// repeater
+
+main: function integer (argc: integer, argv: carray [] string) = {
+  i: integer;
+  for (i = 1; i < argc; i++) {
+    print argv[i], "\n";
+  } 
+  return 0;
+}

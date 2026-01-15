@@ -1,0 +1,12 @@
+test_length: function void () = {
+	arr: array [10] integer;
+	len: integer = #arr;
+	print "Length: ", len, "\n";
+}
+
+process: function void (data: array [] integer) = {
+	i: integer;
+	for(i=0;i<#data;i++) {
+		print data[i], " ";
+	}
+}

@@ -1,0 +1,6 @@
+// Applying # to non-array 
+main: function integer () = {
+    x: integer = 5;
+    len: integer = #x;
+    return 0;
+}

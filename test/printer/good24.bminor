@@ -1,0 +1,13 @@
+/* string format expr */
+x: integer = 65;
+s: string = "hello \w\o\R\l\d";
+b: boolean = false;
+min: function integer ( a: integer, b: integer ) =
+{
+if(a > b) return a;
+else return b;
+}
+testfunc: function void ( z: integer ) =
+{
+print "minimum", min(10, 5), "\n", z=10, z==10;
+}

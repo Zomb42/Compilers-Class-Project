@@ -1,0 +1,8 @@
+main: function integer () = {
+	x: integer = 42;
+	y: string = "answer";
+	print "The ", y, " is ", x, "\n";
+	print;
+	print "Done\n";
+	return 0;
+}

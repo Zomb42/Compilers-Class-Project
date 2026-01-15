@@ -1,0 +1,11 @@
+test_blocks: function integer () = {
+	x: integer = 1;
+	{
+		y: integer = 2;
+		{
+			z: integer = 3;
+			x = x+y+z;
+		}
+	}
+	return x;
+}

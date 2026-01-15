@@ -1,0 +1,6 @@
+countdown: function void (n: integer) = {
+    while (n > 0) {
+        print n;
+        n--;
+    }
+}

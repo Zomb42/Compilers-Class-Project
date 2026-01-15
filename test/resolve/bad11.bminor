@@ -1,0 +1,5 @@
+main: function integer () = {
+    if(true) print "yes";
+    else x: integer = 10;
+    return 0;
+}

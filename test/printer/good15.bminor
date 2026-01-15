@@ -1,0 +1,15 @@
+return_void: function void () = {
+	return;
+}
+
+return_expr: function integer () = {
+	return 42;
+}
+
+return_complex: function integer (x: integer) = {
+	if(x>0) {
+		return x*2;
+	} else {
+		return -1;
+	}
+}

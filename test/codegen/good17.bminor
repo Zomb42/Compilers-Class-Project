@@ -1,0 +1,11 @@
+add: function integer (a: integer, b: integer) = {
+    return a + b;
+}
+
+compute: function integer (x: integer) = {
+    return add(x, add(x, x));
+}
+
+main: function integer () = {
+    return compute(5);
+}

@@ -1,0 +1,7 @@
+//Adding string to integer 
+main: function integer () = {
+    x: integer = 5;
+    s: string = "hello";
+    y: integer = x + s;
+    return 0;
+}

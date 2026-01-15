@@ -1,0 +1,7 @@
+main: function integer () = {
+    a: integer = 10;
+    b: integer = 20;
+    c: integer = 30;
+    
+    return (a + b) * c - (a * b) + (c / a);
+}

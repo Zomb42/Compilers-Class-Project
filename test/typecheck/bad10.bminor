@@ -1,0 +1,7 @@
+/*
+Incorrect: Mismatched types in forward declaration
+*/
+x: function integer(a:char);
+x: function integer(a:integer) = {
+return 0;
+}

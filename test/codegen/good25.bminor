@@ -1,0 +1,58 @@
+// Test stack alignment - calls printf which requires aligned stack
+// This would crash or behave incorrectly without proper alignment
+
+helper1: function integer (a: integer) = {
+    return a + 1;
+}
+
+helper2: function integer (a: integer, b: integer) = {
+    return a + b;
+}
+
+helper3: function integer (a: integer, b: integer, c: integer) = {
+    return a + b + c;
+}
+
+// Function with no locals (should add padding)
+test_no_locals: function integer () = {
+    return helper1(5);
+}
+
+// Function with 1 local (odd multiple of 8, no padding needed)
+test_one_local: function integer () = {
+    x: integer = 10;
+    return helper1(x);
+}
+
+// Function with 2 locals (even multiple of 8, needs padding)
+test_two_locals: function integer () = {
+    x: integer = 10;
+    y: integer = 20;
+    return helper2(x, y);
+}
+
+// Function with 3 locals (odd multiple, no padding)
+test_three_locals: function integer () = {
+    x: integer = 10;
+    y: integer = 20;
+    z: integer = 30;
+    return helper3(x, y, z);
+}
+
+// Nested calls to stress test alignment
+deep_recursion: function integer (n: integer) = {
+    if (n <= 0) {
+        return 0;
+    }
+    x: integer = deep_recursion(n - 1);
+    return x + n;
+}
+
+main: function integer () = {
+    print "test_no_locals: ", test_no_locals(), "\n";
+    print "test_one_local: ", test_one_local(), "\n";
+    print "test_two_locals: ", test_two_locals(), "\n";
+    print "test_three_locals: ", test_three_locals(), "\n";
+    print "deep_recursion(10): ", deep_recursion(10), "\n";
+    return 0;
+}

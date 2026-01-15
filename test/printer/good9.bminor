@@ -1,0 +1,8 @@
+test_inc_dec: function void () = {
+	x: integer = 0;
+	y: integer;
+	x++;
+	x--;
+	y = x++;
+	y = x--;
+}

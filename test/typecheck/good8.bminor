@@ -1,0 +1,9 @@
+// While loops 
+main: function integer () = {
+    i: integer = 0;
+    while(i < 10) {
+        print i;
+        i++;
+    }
+    return 0;
+}

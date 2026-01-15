@@ -1,0 +1,21 @@
+// array and strings (pointers suck)
+a: carray [] auto = {"0","1","2"};
+
+funprint: function void (j: integer, arr: carray [] string) = {
+  i: integer;
+  for (i = 0; i < j; i++) {
+    print arr[i], "\n";
+  } 
+}
+stupider_print: function void (j: integer, arr: carray [] string) = {
+  funprint(j, arr);
+}
+main: function integer (argc: integer, argv: carray [] string) = {
+  i: integer;
+  for (i = 0; i < argc; i++) {
+    print argv[i], "\n";
+  } 
+  stupider_print(argc, argv);
+  stupider_print(3, a);
+  return 0;
+}

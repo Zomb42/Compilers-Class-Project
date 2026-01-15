@@ -1,0 +1,1 @@
+s: string = "Line 1\nLine 2\tTabbed\0x41 ahasdf \0x";

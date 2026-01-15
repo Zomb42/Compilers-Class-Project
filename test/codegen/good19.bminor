@@ -1,0 +1,17 @@
+calculate: function integer (x: integer, y: integer) = {
+    result: integer = 0;
+    
+    if (x > y) {
+        result = x - y;
+    } else {
+        result = y - x;
+    }
+    
+    return result * 2;
+}
+
+main: function integer () = {
+    info: integer = calculate(15,10) + calculate(5,20);
+    print info;
+    return calculate(15, 10) + calculate(5, 20);
+}

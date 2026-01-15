@@ -1,0 +1,24 @@
+/*
+Correct: A program to plot a quadratic function. 
+*/
+/* Make use of atoi from the standard library */
+atoi: function integer( s: string );
+quadratic: function integer ( a: integer, b: integer, c: integer, x: integer ) = {
+return a*x*x + b*x + c*x;
+}
+main: function integer ( argc: integer, argv: array [] string ) =  {
+      if(argc<3) {
+          print "use: ", argv[0], "[a] [b] [c] [start] [end]\n";
+      }
+      a: integer = atoi(argv[0]);
+      b: integer = atoi(argv[1]);
+      c: integer = atoi(argv[2]);
+      start: integer = atoi(argv[3]);
+      end: integer = atoi(argv[4]);
+      x: integer;
+      
+      for(x=start;x<end;x++) {
+          print x, " ", quadratic(a,b,c,x), "\n";
+      }
+      return 0;
+}

@@ -1,0 +1,6 @@
+// Array length operator 
+main: function integer () = {
+    arr: array [10] integer;
+    len: integer = #arr;
+    return len;
+}

@@ -1,0 +1,9 @@
+// Function returning array 
+foo: function array [5] integer () = {
+    arr: array [5] integer;
+    return arr;
+}
+
+main: function integer () = {
+    return 0;
+}

@@ -1,0 +1,13 @@
+square: function integer (n: integer);
+
+cube: function integer (n: integer) = {
+	return n*n*n;
+}
+
+add: function integer (a: integer, b: integer) = {
+	return a+b;
+}
+
+greet: function void () = {
+	print "Hello, World!\n";
+}

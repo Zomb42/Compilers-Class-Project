@@ -1,0 +1,23 @@
+fibonacci: function integer (n: integer) = {
+	if(n<=1) {
+		return n;
+	}
+	a: integer = 0;
+	b: integer = 1;
+	i: integer;
+	for(i=2;i<=n;i++) {
+		temp: integer = a+b;
+		a = b;
+		b = temp;
+	}
+	return b;
+}
+
+main: function integer (argc: integer, argv: carray [10] string) = {
+	i: integer;
+	print "Fibonacci sequence:\n";
+	for(i=0;i<10;i++) {
+		print "fib(", i, ") = ", fibonacci(i), "\n";
+	}
+	return 0;
+}

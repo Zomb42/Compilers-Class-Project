@@ -1,0 +1,122 @@
+// Full bminor program + multiple prototypes
+
+// function prototypes
+factorial : function integer ( n: integer );
+fibonacci : function integer ( n: integer );
+sum_range : function integer ( a: integer, b: integer );
+is_prime : function boolean ( n: integer );
+print_primes : function void ( limit: integer );
+
+// function definitions
+factorial : function integer ( n: integer ) = {
+    if (n < 0) return -1;
+    result : integer = 1;
+    i : integer;
+    for (i = 2; i <= n; i++) {
+        result = result * i;
+    }
+    return result;
+}
+
+fibonacci : function integer ( n: integer ) = {
+    if (n <= 0) return 0;
+    if (n == 1) return 1;
+    return fibonacci(n - 1) + fibonacci(n - 2);
+}
+
+sum_range : function integer ( a: integer, b: integer ) = {
+    total : integer = 0;
+    i : integer;
+    for (i = a; i <= b; i++) {
+        total = total + i;
+    }
+    return total;
+}
+
+is_prime : function boolean ( n: integer ) = {
+    if (n <= 1) return false;
+    i : integer;
+    for (i = 2; i * i <= n; i++) {
+        if (n % i == 0) return false;
+    }
+    return true;
+}
+
+print_primes : function void ( limit: integer ) = {
+    i : integer;
+    for (i = 2; i <= limit; i++) {
+        if (is_prime(i)) {
+            print(i);
+        }
+    }
+}
+
+main : function integer () = {
+    print("=== Bminor Example Program ===");
+
+    x : integer = 5;
+    y : integer = 10;
+    z : integer;
+
+    print("x = "); print(x);
+    print("y = "); print(y);
+
+    z = sum_range(x, y);
+    print("Sum from x to y = "); print(z);
+
+    f : integer = factorial(5);
+    print("factorial(5) = "); print(f);
+
+    fib10 : integer = fibonacci(10);
+    print("fibonacci(10) = "); print(fib10);
+
+    print("Prime numbers up to 30:");
+    print_primes(30);
+
+    // Nested loops and conditions
+    print("Multiplication table (1 to 5):");
+    i : integer;
+    j : integer;
+    for (i = 1; i <= 5; i++) {
+        for (j = 1; j <= 5; j++) {
+            print(i * j);
+        }
+    }
+
+    // Testing boolean logic
+    print("Testing boolean expressions:");
+    a : boolean = true;
+    b : boolean = false;
+    if (a && !b) {
+        print("Logic works!");
+    } else {
+        print("Logic failed.");
+    }
+
+    // Testing comparisons
+    if (x < y) {
+        print("x < y");
+    } else if (x == y) {
+        print("x == y");
+    } else {
+        print("x > y");
+    }
+
+    // Arrays (if supported)
+    arr : array [5] integer;
+    for (i = 0; i < #arr; i++) {
+        arr[i] = i+1;
+    }
+    print("Array length:");
+    print(#arr);
+
+    sum : integer = 0;
+    for (i = 0; i < #arr; i++) {
+        sum = sum + arr[i];
+    }
+    print "Sum of array = "; 
+    print sum;
+
+    print "=== End of Program ===";
+    return 0;
+}

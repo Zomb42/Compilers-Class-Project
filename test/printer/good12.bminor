@@ -1,0 +1,10 @@
+empty: function void () = {
+}
+
+do_nothing: function integer () = {
+	return 0;
+}
+
+simple: function void () = {
+	x: integer;
+}

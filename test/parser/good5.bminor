@@ -1,0 +1,6 @@
+test: function integer () = {
+    x: integer = 1 + 2 * 3;
+    y: integer = (4 + 5) * 6;
+    z: integer = x ^ 2;
+    return z;
+}

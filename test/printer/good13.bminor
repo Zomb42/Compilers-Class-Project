@@ -1,0 +1,9 @@
+global_x: integer = 100;
+global_y: integer = 200;
+global_name: string = "Program";
+
+main: function integer () = {
+	local_x: integer = global_x+global_y;
+	print global_name, ": ", local_x, "\n";
+	return 0;
+}

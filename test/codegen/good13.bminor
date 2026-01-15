@@ -1,0 +1,10 @@
+sum6: function integer (a: integer, b: integer, c: integer, d: integer, e: integer, f: integer) = {
+    return a + b + c + d + e + f;
+}
+
+main: function integer () = {
+     
+    test: integer = sum6(1, 2, 3, 4, 5, 6);
+    print test, "\n";
+    return test;
+}

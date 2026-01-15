@@ -1,0 +1,5 @@
+decimal: integer = 123;
+hex: integer = 0x1A2Ba;
+binary: integer = 0b10101;
+double_val: double = 3.14159;
+scientific: double = 1.23e-4;

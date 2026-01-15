@@ -1,0 +1,6 @@
+// Non-constant global initializer 
+x: integer = 5 + 10;
+
+main: function integer () = {
+    return 0;
+}

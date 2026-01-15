@@ -1,0 +1,5 @@
+a: array [5] integer;
+b: array [5] integer = {1,2,3,4,5};
+empty: array [10] boolean;
+matrix: array [3] array [4] integer;
+carr: carray [100] char;
